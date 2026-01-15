@@ -1,0 +1,51 @@
+﻿<Window x:Class="stackesverem.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:stackesverem"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <!-- VEREM -->
+        <GroupBox Header="Verem (Stack)" Grid.Column="0" Margin="5">
+            <StackPanel>
+
+                <TextBlock Text="Új elem:"/>
+                <TextBox x:Name="StackInput" Margin="5"/>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button Content="Push" Width="80" Margin="5" Click="StackPush_Click"/>
+                    <Button Content="Pop" Width="80" Margin="5" Click="StackPop_Click"/>
+                </StackPanel>
+
+                <TextBlock x:Name="StackStatus" Foreground="Red" Margin="5"/>
+
+                <ListBox x:Name="StackList" Height="250" Margin="5"/>
+            </StackPanel>
+        </GroupBox>
+
+        <!-- SOR -->
+        <GroupBox Header="Sor (Queue)" Grid.Column="1" Margin="5">
+            <StackPanel>
+
+                <TextBlock Text="Új elem:"/>
+                <TextBox x:Name="QueueInput" Margin="5"/>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button Content="Enqueue" Width="80" Margin="5" Click="QueuePush_Click"/>
+                    <Button Content="Dequeue" Width="80" Margin="5" Click="QueuePop_Click"/>
+                </StackPanel>
+
+                <TextBlock x:Name="QueueStatus" Foreground="Red" Margin="5"/>
+
+                <ListBox x:Name="QueueList" Height="250" Margin="5"/>
+            </StackPanel>
+        </GroupBox>
+    </Grid>
+</Window>
